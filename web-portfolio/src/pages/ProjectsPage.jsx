@@ -264,11 +264,11 @@ export default function ProjectsPage() {
               Let's talk!
             </h2>
             <a
-              href="mailto:nwankwo908@gmail.com"
+              href="mailto:hi@osinwankwo.com"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-black text-lg hover:opacity-90 transition-opacity"
               style={{ fontFamily: "Alte Haas Grotesk, system-ui, sans-serif" }}
             >
-              nwankwo908@gmail.com
+              hi@osinwankwo.com
               <span className="inline-block -rotate-135" aria-hidden>
                 →
               </span>

@@ -192,10 +192,10 @@ export default function App() {
             <div className="lg:col-span-4 max-w-md">
               <p className="text-white font-bold text-2xl mb-2">Let&apos;s Talk</p>
               <a
-                href="mailto:nwankwo908@gmail.com"
+                href="mailto:hi@osinwankwo.com"
                 className="text-white/90 text-lg hover:text-white transition-colors break-all"
               >
-                nwankwo908@gmail.com
+                hi@osinwankwo.com
               </a>
             </div>
             <div className="lg:col-span-5 lg:col-start-8 flex flex-col sm:flex-row gap-4 items-start">
@@ -443,10 +443,10 @@ export default function App() {
                 Let&apos;s talk!
               </h2>
               <a
-                href="mailto:nwankwo908@gmail.com"
+                href="mailto:hi@osinwankwo.com"
                 className="inline-flex items-center justify-center w-fit px-6 py-3 rounded-full bg-[#0045bf] text-white font-medium text-base hover:opacity-90 transition-opacity"
               >
-                nwankwo908@gmail.com →
+                hi@osinwankwo.com →
               </a>
             </div>
           </div>
