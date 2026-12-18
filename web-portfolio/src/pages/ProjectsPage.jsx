@@ -165,6 +165,15 @@ export default function ProjectsPage() {
     };
   }, [lenis]);
 
+  // Set custom browser tab title for the Projects page
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = "Projects | Product Engineer";
+    return () => {
+      document.title = previousTitle;
+    };
+  }, []);
+
   // Clear nav state when we were asked to scroll to top
   useEffect(() => {
     if (location.state?.scrollTo === "top") {
@@ -182,7 +191,7 @@ export default function ProjectsPage() {
               className="font-bold text-4xl sm:text-5xl tracking-[-0.01em] text-black"
               style={{ fontFamily: "Roboto, system-ui, sans-serif", lineHeight: 1.2 }}
             >
-              Projects
+              Projects | Product Engineer
             </h1>
             <p
               className="text-lg sm:text-xl text-black/90 tracking-[-0.02em]"
